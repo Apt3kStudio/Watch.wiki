@@ -1,0 +1,1 @@
+https://www.link-labs.com/blog/bluetooth-vs-bluetooth-low-energy
