@@ -1,0 +1,1 @@
+[Xamarin.Essentials: Geolocation](https://docs.microsoft.com/en-us/xamarin/essentials/geolocation?context=xamarin%2Fxamarin-forms&tabs=android)
