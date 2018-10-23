@@ -8,4 +8,5 @@
 [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 # Sample Apps + companion Mobile App
 [Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
-
+### Relevant Apps samples
+[FindMyPhone](https://developer.xamarin.com/samples/monodroid/wear/FindMyPhoneSample/)
