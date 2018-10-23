@@ -13,4 +13,5 @@ Here is a link to all of the repo's code
 [Android sample code ](https://github.com/xamarin/monodroid-samples)
 
 ### Relevant Apps samples
+We should dig into the code and use what's relevant to our development.
 [FindMyPhone](https://developer.xamarin.com/samples/monodroid/wear/FindMyPhoneSample/)
