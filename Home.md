@@ -5,7 +5,7 @@
 /
 [Take Notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
 /
-[App Concept ](https://github.com/Apt3kStudio/Watch/wiki/**Concept)
+[Implementation Documentation](https://github.com/Apt3kStudio/Watch/wiki/**Concept)
 
 ***
 
