@@ -2,9 +2,9 @@
 ***
 
 [Todo - List](https://workflowy.com/s/FoAY.6B7ecPZ6tJ)
-|
-[Huddles notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
-|
+/
+[Take Notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
+/
 [App Concept ](https://github.com/Apt3kStudio/Watch/wiki/**Concept)
 
 ***
