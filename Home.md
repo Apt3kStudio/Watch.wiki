@@ -4,7 +4,7 @@
 |
 [Take Notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
 |
-[Flowcharts](https://github.com/Apt3kStudio/Watch/wiki/Concept)
+[Concept](https://github.com/Apt3kStudio/Watch/wiki/Concept)
 ***
 
 
