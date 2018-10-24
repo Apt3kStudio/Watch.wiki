@@ -1,9 +1,11 @@
 
 ***
+WorkFlowy: 
 [Todo - List](https://workflowy.com/s/FoAY.6B7ecPZ6tJ)
 |
 [Take Notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
-|
+***
+Pages: 
 [Concept](https://github.com/Apt3kStudio/Watch/wiki/Concept)
 |
 [Technologies](https://github.com/Apt3kStudio/Watch/wiki/Technology)
