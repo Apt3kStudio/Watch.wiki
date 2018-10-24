@@ -22,4 +22,7 @@ We should dig into the code and use what's relevant to our development.
 
 The example application is open source and available on GitHub. Developers can modify it to use their own data and custom locators.
 
+### Videos:
+[Xamarin conference, they talk about routing](https://m.youtube.com/watch?v=ZLN8spxSVDg)
+
 
