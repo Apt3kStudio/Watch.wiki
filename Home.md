@@ -22,7 +22,11 @@ We should dig into the code and use what's relevant to our development.
 
 The example application is open source and available on GitHub. Developers can modify it to use their own data and custom locators.
 
+### Relevant repos 
+
+[Sample Code](https://github.com/topics/indoor-positioning?o=desc&s=forks)
+
+
 ### Videos:
 [Xamarin conference, they talk about routing](https://m.youtube.com/watch?v=ZLN8spxSVDg)
-
 
