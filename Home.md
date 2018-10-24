@@ -6,7 +6,7 @@
 |
 [Concept](https://github.com/Apt3kStudio/Watch/wiki/Concept)
 |
-[Technology](https://github.com/Apt3kStudio/Watch/wiki/Technology)
+[Technologies](https://github.com/Apt3kStudio/Watch/wiki/Technology)
 ***
 
 
