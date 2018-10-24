@@ -5,6 +5,8 @@
 [Take Notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
 |
 [Concept](https://github.com/Apt3kStudio/Watch/wiki/Concept)
+|
+[Technology](https://github.com/Apt3kStudio/Watch/wiki/Technology)
 ***
 
 
