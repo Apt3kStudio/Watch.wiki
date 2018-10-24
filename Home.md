@@ -4,6 +4,10 @@
 [Huddles notes](https://workflowy.com/s/FoAY.ldcFjsABgu) 
 |
 [App Concept ](https://github.com/Apt3kStudio/Watch/wiki/**Concept)
+
+***
+
+
 # Technology
 [Geolocation for iOS, Android and Windows](https://workflowy.com/s/FoAY.0pg0ymLUCQ)
 # GitFlow
