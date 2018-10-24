@@ -15,3 +15,7 @@ We should list the technologies we are going to be using here.
 For example.
 * ASP.Net Core
 * Xamarin
+
+##
+Xamarin links:
+[Xamarin-Documentation](https://github.com/Apt3kStudio/Watch/wiki/Xamarin-Documentation)
