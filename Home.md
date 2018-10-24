@@ -15,3 +15,11 @@ Here is a link to all of the repo's code
 ### Relevant Apps samples
 We should dig into the code and use what's relevant to our development.
 [FindMyPhone](https://developer.xamarin.com/samples/monodroid/wear/FindMyPhoneSample/) is an app that let you find a phone and by sending an intent which the phone companion app will process to sound an alarm. 
+
+
+### In door routing 
+[The in door Routing ](https://developers.arcgis.com/example-apps/indoor-routing-xamarin/) Route and track indoors using custom building data, indoor network and locators. The example app uses Esri's Redlands Campus data, indoor network and locators to find offices or employees and route between indoor spaces.
+
+The example application is open source and available on GitHub. Developers can modify it to use their own data and custom locators.
+
+
