@@ -9,6 +9,7 @@ Pages:
 [Concept](https://github.com/Apt3kStudio/Watch/wiki/Concept)
 |
 [Technologies](https://github.com/Apt3kStudio/Watch/wiki/Technology)
+| [Phone](https://github.com/Apt3kStudio/Phone/wiki)
 ***
 
 
