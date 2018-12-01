@@ -1,1 +1,0 @@
-[Xamarin.Essentials provides developers with cross-platform APIs for their mobile applications.](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms)
