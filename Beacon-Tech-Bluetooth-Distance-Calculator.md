@@ -1,1 +1,0 @@
-https://altbeacon.github.io/android-beacon-library/distance-calculations.html
