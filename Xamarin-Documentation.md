@@ -1,1 +1,0 @@
-[Xamarin Documentation](https://docs.microsoft.com/en-us/xamarin/)
